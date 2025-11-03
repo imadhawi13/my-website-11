@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ROWD</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="login-container">
+  <h1>ROWD Login</h1>
+  <input type="text" id="username" placeholder="Enter name">
+  <input type="password" id="password" placeholder="Enter code">
+  <button onclick="login()">Login</button>
+  <p id="error-msg"></p>
+</div>
+
+<div id="dashboard" style="display:none;">
+  <h2 id="welcome"></h2>
+
+  <div id="admin-panel" style="display:none;">
+    <h3>Admin Panel</h3>
+    <div class="admin-section">
+      <h4>Add Employee</h4>
+      <input type="text" id="newEmployeeName" placeholder="Employee Name">
+      <input type="text" id="newEmployeePass" placeholder="Password">
+      <button onclick="addEmployee()">Add Employee</button>
+      <p>Employee List:</p>
+      <ul id="employeeList"></ul>
+    </div>
+
+    <div class="admin-section">
+      <h4>Add Schedule</h4>
+      <input type="text" id="newSchedule" placeholder="Schedule Info">
+      <input type="text" id="newSchedulePhoto" placeholder="Photo URL">
+      <button onclick="addSchedule()">Add Schedule</button>
+    </div>
+
+    <div class="admin-section">
+      <h4>Add Event</h4>
+      <input type="text" id="newEvent" placeholder="Event Info">
+      <input type="text" id="newEventPhoto" placeholder="Photo URL">
+      <button onclick="addEvent()">Add Event</button>
+    </div>
+  </div>
+
+  <div id="windows">
+    <div class="window" id="scheduleWindow">
+      <h3>Schedules</h3>
+      <ul id="scheduleList"></ul>
+    </div>
+    <div class="window" id="eventsWindow">
+      <h3>Events</h3>
+      <ul id="eventsList"></ul>
+    </div>
+    <div class="window" id="reportsWindow">
+      <h3>Reports</h3>
+      <textarea id="reportText" placeholder="Write your report"></textarea>
+      <button onclick="submitReport()">Submit Report</button>
+      <ul id="reportsList"></ul>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
